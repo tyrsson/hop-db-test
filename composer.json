@@ -1,0 +1,12 @@
+{
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "require": {
+        "laminas/laminas-db": "^2.6",
+        "laminas/laminas-servicemanager": "^2.6",
+        "laminas/laminas-config-aggregator": "^1.0"
+    }
+}
